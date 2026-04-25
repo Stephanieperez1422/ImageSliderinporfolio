@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stephanie Perez · Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="avatar">S</div>
+    <h1>Stephanie's project portfolio</h1>
+    <p>A collection of websites and projects I've built</p>
+  </div>
+
+  <!-- PHOTO SLIDER SECTION -->
+  <p class="section-label">Photo gallery</p>
+
+  <div class="featured slider-section">
+    <div class="featured-badge">📷 My Photos</div>
+
+    <div class="slider-wrapper">
+      <div class="slides">
+        <img class="slide" src="IMG_8377.jpeg" alt="Sticker wall NYC" />
+        <img class="slide" src="IMG_7623.jpeg" alt="Queensboro Bridge NYC" />
+        <img class="slide" src="IMG_5180.jpeg" alt="Waterfront at dusk" />
+        <img class="slide" src="IMG_4457.jpeg" alt="Hudson River sunset" />
+        <img class="slide" src="IMG_4446.jpeg" alt="White flowers" />
+        <img class="slide" src="IMG_1193.jpeg" alt="Beach sunrise Puerto Rico" />
+        <img class="slide" src="IMG_0926.jpeg" alt="Clear water Puerto Rico" />
+        <img class="slide" src="IMG_0654.jpeg" alt="Ocean sailboat sunset" />
+      </div>
+
+      <button class="nav-btn prev" onclick="changeSlide(-1)">&#8592;</button>
+      <button class="nav-btn next" onclick="changeSlide(1)">&#8594;</button>
+
+      <div class="slide-counter">
+        <span id="current">1</span> / <span id="total">8</span>
+      </div>
+    </div>
+
+    <!-- Dots -->
+    <div class="dots" id="dots"></div>
+
+    <!-- Caption -->
+    <div class="slide-caption" id="caption"></div>
+  </div>
+
+  <!-- FEATURED PROJECT -->
+  <p class="section-label">Featured project</p>
+
+  <div class="featured">
+    <div class="featured-badge">⭐ Featured</div>
+    <div class="featured-top">
+      <div class="featured-icon">🏋️</div>
+      <div>
+        <div class="featured-title">The Performance Plate</div>
+        <div class="featured-desc">A full multi-page fitness and nutrition website covering muscle building, fat loss, and nutrition basics. Includes four working calculators (TDEE, protein, macros, BMI), a responsive navbar, accordion sections, fade-in animations, and a contact form.</div>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill">index.html</span>
+      <span class="pill">choose-your-path.html</span>
+      <span class="pill">buildmuscle.html</span>
+      <span class="pill">losefat.html</span>
+      <span class="pill">nutrition.html</span>
+      <span class="pill">tools.html</span>
+      <span class="pill">contact.html</span>
+    </div>
+    <div class="tags">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">Responsive</span>
+      <span class="tag">Multi-page</span>
+      <span class="tag">Calculators</span>
+    </div>
+    <a class="card-link" href="#">View project ↗</a>
+  </div>
+
+  <!-- OTHER PROJECTS -->
+  <p class="section-label">Other projects</p>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="accent a1"></div>
+      <div class="card-icon">🪙</div>
+      <h3>Coin toss simulation</h3>
+      <p>Simulates 100 coin flips and displays heads vs. tails with a visual bar chart.</p>
+      <div class="card-tags">
+        <span class="ctag">JavaScript</span>
+        <span class="ctag">HTML</span>
+      </div>
+      <a class="clink" href="projects/coinToss.html" target="_blank">View project ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="accent a2"></div>
+      <div class="card-icon">🎲</div>
+      <h3>Random values generator</h3>
+      <p>Generates random numbers across three ranges (1–27, 1–178, 1–600).</p>
+      <div class="card-tags">
+        <span class="ctag">JavaScript</span>
+        <span class="ctag">HTML</span>
+      </div>
+      <a class="clink" href="projects/randomValues.html" target="_blank">View project ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="accent a3"></div>
+      <div class="card-icon">💻</div>
+      <h3>JS basics</h3>
+      <p>Variables, DOM manipulation, a mini calculator, and type concepts.</p>
+      <div class="card-tags">
+        <span class="ctag">HTML</span>
+        <span class="ctag">JavaScript</span>
+      </div>
+      <a class="clink" href="projects/jsBasics.html" target="_blank">View project ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="accent a4"></div>
+      <div class="card-icon">🔁</div>
+      <h3>Loops assignment</h3>
+      <p>Demonstrates for, while, and do-while loops with sum and product calculations.</p>
+      <div class="card-tags">
+        <span class="ctag">HTML</span>
+        <span class="ctag">JavaScript</span>
+      </div>
+      <a class="clink" href="projects/loops.html" target="_blank">View project ↗</a>
+    </div>
+
+    <div class="card wip">
+      <div class="accent a5"></div>
+      <div class="card-icon">🏊</div>
+      <h3>Private swim lessons</h3>
+      <p>Responsive navbar with dropdown for a swim school. Full page coming soon.</p>
+      <div class="card-tags">
+        <span class="ctag">HTML</span>
+        <span class="ctag">CSS</span>
+        <span class="wip-tag">🚧 In progress</span>
+      </div>
+      <a class="clink wip-link" href="projects/swimLessons/index.html" target="_blank">View project ↗ · In progress</a>
+    </div>
+
+  </div>
+
+  <footer>made with love · stephanie's portfolio</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
